@@ -12,7 +12,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: mono45-headline, monospace;
+  text-transform: uppercase;
   font-weight: 700;
   font-style: normal;
 }
@@ -30,17 +30,14 @@ body {
   background-color: var(--light);
   text-transform: uppercase;
   overflow-x: hidden;
+  font-weight: 400;
 }
 
 .intro {
-  position: relative;
-  height: 1000px;
-  overflow: hidden;
   text-align: center;
-  display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--light);
+  color: var(--dark);
 }
 .gradient {
   object-fit: cover;
@@ -53,17 +50,19 @@ body {
 
 .header-text {
   position: relative;
+  font-family: "futura-pt", sans-serif;
+font-style: normal;
 }
 .header-text h1 {
   font-size: 120px;
+  font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 7px;
   text-underline-offset: 0.15em;
 }
 .header-text h3 {
-  font-family: poppins, sans-serif;
   font-size: 36px;
-  font-weight: 200;
+  font-weight: 500;
   margin-bottom: 20px;
 }
 
@@ -87,15 +86,15 @@ body {
   font-size: 90px;
   -webkit-text-stroke-color: var(--light);
   -webkit-text-stroke-width: 2px;
-  padding-left: 25%;
-  overflow: visible;
+  padding-bottom: 25%;
+  
   z-index: 2;
   position: absolute;
   width: 75%;
 }
 
 .carousel-item img {
-  height: 500px;
+  height: 500PX;
   object-fit: cover;
 }
 .project-date {
