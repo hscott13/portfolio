@@ -52,17 +52,19 @@ body {
 .header-text {
   text-transform: none;
   position: relative;
-  font-family: "map-roman-compressed", serif;
+  font-family: futura-100, serif;
 font-weight: 400;
 font-style: normal;
-letter-spacing: 3px;
+;
+
 }
 .header-text h1 {
-  font-size: 120px;
+  font-size: 200px;
   font-weight: 700;
   text-decoration: underline;
   text-decoration-thickness: 5px;
   text-underline-offset: 0.15em;
+  text-transform: uppercase;
 }
 .header-text h3 {
   font-size: 36px;
