@@ -1,6 +1,6 @@
 :root {
-  --light: #fdfefe;
-  --dark: ##252525;
+  --light: #0a0a0a;
+  --dark: #fdfefe;
 }
 .active {
   font-weight: bolder;
@@ -12,12 +12,13 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: mono45-headline, monospace;
+  
   font-weight: 700;
   font-style: normal;
 }
 body {
-  font-family: poppins, sans-serif;
+  background-color: var(--light);
+  font-family: futura-100, sans-serif;
   font-weight: 400;
   font-style: normal;
   color: var(--dark);
@@ -30,17 +31,18 @@ body {
   background-color: var(--light);
   text-transform: uppercase;
   overflow-x: hidden;
+  font-weight: 400;
+  
 }
 
+
 .intro {
-  position: relative;
-  height: 1000px;
-  overflow: hidden;
   text-align: center;
-  display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--light);
+  color: var(--dark);
+  padding-top: 100px;
+  padding-bottom: 100px;
 }
 .gradient {
   object-fit: cover;
@@ -52,18 +54,25 @@ body {
 }
 
 .header-text {
+  text-transform: none;
   position: relative;
+  font-family: futura-100, serif;
+font-weight: 400;
+font-style: normal;
+;
+
 }
 .header-text h1 {
-  font-size: 120px;
+  font-size: 200px;
+  font-weight: 700;
   text-decoration: underline;
-  text-decoration-thickness: 7px;
+  text-decoration-thickness: 5px;
   text-underline-offset: 0.15em;
+  text-transform: uppercase;
 }
 .header-text h3 {
-  font-family: poppins, sans-serif;
   font-size: 36px;
-  font-weight: 200;
+  font-weight: 500;
   margin-bottom: 20px;
 }
 
@@ -78,55 +87,21 @@ body {
   font-size: 1.5rem;
 }
 
-.showreel {
-  height: 650px;
-  padding-top: 25px;
+.projects h3 {
+  font-size: 75px;
+  text-transform: uppercase;
 }
 
-.project h3 {
-  font-size: 90px;
-  -webkit-text-stroke-color: var(--light);
-  -webkit-text-stroke-width: 2px;
-  padding-left: 25%;
-  overflow: visible;
-  z-index: 2;
-  position: absolute;
-  width: 75%;
+.project-info {
+  font-size: 20px;
 }
 
-.carousel-item img {
-  height: 500px;
-  object-fit: cover;
+.cv {
+  padding-top: 100px;
 }
-.project-date {
-  justify-content: center;
-  font-size: 36px;
-  font-weight: bold;
-  text-align: center;
-}
-.project-roles {
-  font-size: 24px;
-  padding-bottom: 10px;
-}
-
-.experience {
-  height: 550px;
-  overflow-y: scroll;
-}
-.experience::-webkit-scrollbar {
-  width: 10px;
-  background-color: transparent;
-}
-.experience::-webkit-scrollbar-track {
-  background-color: rgba(0, 0, 0, 0.1);
-  border-radius: 4px;
-}
-.experience::-webkit-scrollbar-thumb {
-  background-color: #252525;
-  border-radius: 4px;
-}
-.cv h3 {
-  padding-left: 20px;
+.divider {
+  border-color: rgb(50, 50, 50) !important;
+  padding-bottom: 5px;
 }
 .block {
   width: auto;
@@ -135,8 +110,8 @@ body {
 }
 
 .special-border {
-  border: 5px solid #252525;
-  border-radius: 5px;
+  border: 5px solid #fdfefe;
+  
 }
 .contact {
   height: 100vh;
