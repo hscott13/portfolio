@@ -32,8 +32,12 @@ body {
   text-transform: uppercase;
   overflow-x: hidden;
   font-weight: 400;
+  
 }
 
+.navbar a {
+  color: white;
+}
 .intro {
   text-align: center;
   align-items: center;
@@ -81,42 +85,6 @@ font-style: normal;
   text-decoration: none;
   font-weight: 600;
   font-size: 1.5rem;
-}
-
-.showreel {
-  height: 650px;
-  padding-top: 25px;
-}
-
-.project h3 {
-  font-size: 90px;
-  -webkit-text-stroke-color: var(--light);
-  -webkit-text-stroke-width: 2px;
-  padding-bottom: 25%;
-  
-  z-index: 2;
-  position: absolute;
-  width: 75%;
-}
-
-.carousel-item img {
-  height: 500PX;
-  object-fit: cover;
-}
-.project-date {
-  justify-content: center;
-  font-size: 36px;
-  font-weight: bold;
-  text-align: center;
-}
-.project-roles {
-  font-size: 24px;
-  padding-bottom: 10px;
-}
-
-.experience {
-  height: 550px;
-  overflow-y: scroll;
 }
 
 
