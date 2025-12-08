@@ -1,6 +1,6 @@
 :root {
-  --light: #fdfefe;
-  --dark: ##252525;
+  --light: #0a0a0a;
+  --dark: #fdfefe;
 }
 .active {
   font-weight: bolder;
@@ -17,7 +17,8 @@ h6 {
   font-style: normal;
 }
 body {
-  font-family: poppins, sans-serif;
+  background-color: var(--light);
+  font-family: futura-100, sans-serif;
   font-weight: 400;
   font-style: normal;
   color: var(--dark);
@@ -51,9 +52,10 @@ body {
 .header-text {
   text-transform: none;
   position: relative;
-  font-family: gorgias, sans-serif;
+  font-family: "map-roman-compressed", serif;
 font-weight: 400;
 font-style: normal;
+letter-spacing: 3px;
 }
 .header-text h1 {
   font-size: 120px;
@@ -114,18 +116,9 @@ font-style: normal;
   height: 550px;
   overflow-y: scroll;
 }
-.experience::-webkit-scrollbar {
-  width: 10px;
-  background-color: transparent;
-}
-.experience::-webkit-scrollbar-track {
-  background-color: rgba(0, 0, 0, 0.1);
-  border-radius: 4px;
-}
-.experience::-webkit-scrollbar-thumb {
-  background-color: #252525;
-  border-radius: 4px;
-}
+
+
+
 .cv h3 {
   padding-left: 20px;
 }
@@ -136,8 +129,8 @@ font-style: normal;
 }
 
 .special-border {
-  border: 5px solid #252525;
-  border-radius: 5px;
+  border: 5px solid #fdfefe;
+  
 }
 .contact {
   height: 100vh;
