@@ -35,14 +35,14 @@ body {
   
 }
 
-.navbar a {
-  color: white;
-}
+
 .intro {
   text-align: center;
   align-items: center;
   justify-content: center;
   color: var(--dark);
+  padding-top: 100px;
+  padding-bottom: 100px;
 }
 .gradient {
   object-fit: cover;
@@ -87,10 +87,21 @@ font-style: normal;
   font-size: 1.5rem;
 }
 
+.projects h3 {
+  font-size: 75px;
+  text-transform: uppercase;
+}
 
+.project-info {
+  font-size: 20px;
+}
 
-.cv h3 {
-  padding-left: 20px;
+.cv {
+  padding-top: 100px;
+}
+.divider {
+  border-color: rgb(50, 50, 50) !important;
+  padding-bottom: 5px;
 }
 .block {
   width: auto;
